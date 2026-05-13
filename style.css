@@ -1,0 +1,89 @@
+a{
+    text-decoration: none;
+    background-color: #333;
+    color:beige;
+    padding: 4px 15px;
+    border-radius: 5px;
+    margin: 15px;
+}
+.btn-edit{
+    background-color: rgb(124, 124, 244);
+}
+.btn-delete{
+    background-color: rgb(253, 103, 103);
+}
+h1{
+    color: rgb(206, 244, 167);
+}
+
+.form-wrapper{
+  font-weight: 100px;
+  font-size: 20px; 
+    background-color: azure;
+    opacity: 2px;
+    width: 80%; 
+    border-radius: 8px;
+}
+input{
+    border-radius: 4px;
+    width: 30%;
+    height: 25px;
+}
+.log{
+width: 7%;
+ height: 30px;
+    background-color: #333;
+color: beige;
+font-size: 20px;
+ padding: 4px 15px;
+    border-radius: 5px;
+    margin: 15px;
+}
+.log:hover{
+width: 10%;
+ height: 30px;
+ background-color:rgb(166, 87, 239);
+}
+table{
+    width: 650px;
+    height: 300px;
+    margin: 15px;
+    background-color: azure;
+    opacity: 2px;
+     border-radius: 8px;
+}
+
+.btn-edit:hover{
+    background-color: rgb(191, 247, 47);
+}
+.btn-delete:hover{
+    background-color: rgb(191, 247, 47);
+}
+a:hover{
+     text-decoration: none;
+    background-color:rgb(166, 87, 239);
+    color:beige;
+    padding: 4px 15px;
+    border-radius: 5px;
+    margin: 15px;
+}
+body{
+    background-image: url(morskie-oko-tatry.jpg);
+    background-size: cover;
+}
+.cancel-btn:hover{
+     text-decoration: none;
+    background-color:rgb(166, 87, 239);
+    color:beige;
+    padding: 4px 15px;
+    border-radius: 5px;
+    margin: 15px;
+}
+th{
+    color:cornflowerblue;
+    font-size: 25px;
+}
+td{
+    color: black
+     font-size: 17px;
+}
